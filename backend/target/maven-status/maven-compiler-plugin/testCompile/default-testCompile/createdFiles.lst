@@ -1,0 +1,3 @@
+com\ads\dashboard\integration\googleads\GoogleAdsMapperTest.class
+com\ads\dashboard\security\TokenEncryptionServiceTest.class
+com\ads\dashboard\service\AnalyticsServiceTest.class

@@ -1,0 +1,6 @@
+{
+  "name": "Google Ads Campaign Insights Dashboard",
+  "description": "Full-stack advertising analytics platform with React, Spring Boot, MySQL, and Google Ads API integration for monitoring campaign performance, KPIs, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
